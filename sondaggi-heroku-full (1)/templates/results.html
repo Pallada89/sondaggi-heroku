@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% block title %}Risultati - {{ survey.title }}{% endblock %}
+{% block content %}
+<h1>Risultati: {{ survey.title }}</h1>
+<p class="meta">Voti totali: {{ total }}</p>
+<ul class="results">
+  {% for o, p in breakdown %}
+    <li>
+      <div class="label">{{ o.text }}</div>
+      <div class="bar"><span style="width: {{ p }}%"></span></div>
+      <div class="pct">{{ p }}%</div>
+    </li>
+  {% endfor %}
+</ul>
+<a class="link" href="{{ url_for('survey_detail', survey_id=survey.id) }}">&larr; Torna al sondaggio</a>
+{% endblock %}

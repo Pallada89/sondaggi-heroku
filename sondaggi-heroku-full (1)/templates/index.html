@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+{% block title %}Sondaggi - Home{% endblock %}
+{% block content %}
+<h1>Sondaggi attivi</h1>
+{% if surveys %}
+  <ul class="cards">
+    {% for s in surveys %}
+      <li>
+        <h3><a href="{{ url_for('survey_detail', survey_id=s.id) }}">{{ s.title }}</a></h3>
+        {% if s.description %}<p>{{ s.description }}</p>{% endif %}
+        <p class="meta">Creato il {{ s.created_at.strftime("%d/%m/%Y") }}</p>
+      </li>
+    {% endfor %}
+  </ul>
+{% else %}
+  <p>Nessun sondaggio ancora. <a href="{{ url_for('create_survey') }}">Creane uno</a>.</p>
+{% endif %}
+{% endblock %}

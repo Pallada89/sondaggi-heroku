@@ -1,0 +1,26 @@
+:root { --fg:#111; --bg:#fff; --muted:#666; --primary:#3b82f6; --accent:#10b981; --err:#ef4444; }
+*{box-sizing:border-box} body{font-family:system-ui,-apple-system,Segoe UI,Roboto; color:var(--fg); background:var(--bg); margin:0}
+header{display:flex; justify-content:space-between; align-items:center; padding:16px 20px; border-bottom:1px solid #eee}
+.brand{font-weight:700; text-decoration:none; color:var(--fg)}
+nav a{color:var(--primary); text-decoration:none}
+main{max-width:840px; margin:24px auto; padding:0 16px}
+h1{margin-top:0}
+.cards{list-style:none; padding:0; display:grid; gap:12px}
+.cards li{border:1px solid #eee; border-radius:12px; padding:12px}
+.meta{color:var(--muted); font-size:0.9rem}
+form label{display:block; margin:10px 0}
+input[type="text"], textarea{width:100%; padding:10px; border:1px solid #ddd; border-radius:8px}
+.option{display:flex; gap:8px; align-items:center}
+button{background:var(--primary); color:white; border:none; padding:10px 16px; border-radius:10px; cursor:pointer}
+button:hover{opacity:.95}
+.link{margin-left:12px}
+.flash{list-style:none; padding:0; margin:0 0 16px}
+.flash li{padding:8px 10px; border-radius:10px}
+.flash .success{background:#ecfdf5; color:#065f46}
+.flash .error{background:#fef2f2; color:#991b1b}
+.results{list-style:none; padding:0; display:grid; gap:10px}
+.results .label{margin-bottom:6px}
+.results .bar{height:12px; background:#f2f2f2; border-radius:999px; overflow:hidden}
+.results .bar span{display:block; height:100%; background:linear-gradient(90deg,var(--primary),var(--accent))}
+.results .pct{color:var(--muted); font-size:0.9rem}
+footer{border-top:1px solid #eee; padding:12px 20px; color:var(--muted)}
